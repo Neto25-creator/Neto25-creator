@@ -19,7 +19,7 @@
 <br/>
 
 
-**Currently at** Nutriz Alimentos.
+
 </details>
 
 <br/>
