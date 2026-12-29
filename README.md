@@ -23,6 +23,16 @@
 
 <br/>
 
+<div align="center">
+  <h2>GitHub Stats</h2>
+  <p>
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&bg_color=080c14&title_color=ffffff&text_color=c9d1d9&icon_color=61dafb&hide_border=true&border_radius=10" alt="GitHub Stats"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&langs_count=8&bg_color=080c14&title_color=ffffff&text_color=c9d1d9&hide_border=true&border_radius=10" alt="Top Languages"/>
+  </p>
+</div>
+
+<br/>
+
 <details>
 <summary><strong>More about me</strong></summary>
 
@@ -44,5 +54,5 @@
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Neto25-creator&label=VISUALIZAÇÕES(PERFIL)&color=080c14&style=for-the-badge" alt="Contador de visitantes"/>
+  <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&label=VISITANTES&color=080c14&style=for-the-badge" alt="Contador de visitantes"/>
 </div>
