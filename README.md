@@ -54,5 +54,5 @@
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&label=VISITANTES&color=080c14&style=for-the-badge" alt="Contador de visitantes"/>
+  <img src="https://komarev.com/ghpvc/?username=Neto25-creator&label=VISITANTES&color=080c14&style=for-the-badge" alt="Contador de visitantes"/>
 </div>
