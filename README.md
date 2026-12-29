@@ -24,12 +24,49 @@
 <br/>
 
 <div align="center">
+  <h2>Projetos em Destaque</h2>
+  <table>
+    <tr>
+      <td width="50%" align="center" valign="top">
+        <h3>TeIA</h3>
+        <p>Projeto voltado à área de tecnologia e inteligência artificial — detalhes, arquitetura e código-fonte disponíveis no repositório.</p>
+        <a href="https://github.com/Neto25-creator/TeIA" target="_blank">
+          <img src="https://img.shields.io/badge/Ver_no_GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver TeIA no GitHub"/>
+        </a>
+      </td>
+      <td width="50%" align="center" valign="top">
+        <h3>tentacle-agy</h3>
+        <p>Plugin de interface flutuante (estilo Dynamic Island) com avatar de polvo para a Google Antigravity IDE, exibindo status de tarefas e acesso rápido via quick-chat.</p>
+        <a href="https://github.com/Neto25-creator/tentacle-agy" target="_blank">
+          <img src="https://img.shields.io/badge/Ver_no_GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver tentacle-agy no GitHub"/>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center" valign="top">
+        <h3>house-prices-ml</h3>
+        <p>Projeto de Machine Learning voltado à análise de dados e estimativa de preços de imóveis.</p>
+        <a href="https://github.com/Neto25-creator/house-prices-ml" target="_blank">
+          <img src="https://img.shields.io/badge/Ver_no_GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver house-prices-ml no GitHub"/>
+        </a>
+      </td>
+      <td width="50%" align="center" valign="top">
+        <h3>machine-learning-soja</h3>
+        <p>Projeto de Machine Learning aplicado a dados da cultura da soja para análise e modelagem preditiva.</p>
+        <a href="https://github.com/Neto25-creator/machine-learning-soja" target="_blank">
+          <img src="https://img.shields.io/badge/Ver_no_GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver machine-learning-soja no GitHub"/>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br/>
+
+<div align="center">
   <h2>GitHub Stats</h2>
   <p>
     <img src="https://streak-stats.demolab.com?user=Neto25-creator&background=080c14&border=080c14&stroke=1e293b&ring=61dafb&fire=61dafb&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=61dafb&sideLabels=c9d1d9&dates=8b949e&border_radius=10" alt="GitHub Streak"/>
-  </p>
-  <p>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Neto25-creator&bg_color=080c14&color=c9d1d9&line=61dafb&point=ffffff&area=true&hide_border=true" alt="Activity Graph"/>
   </p>
 </div>
 
@@ -56,5 +93,5 @@
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Neto25-creator&label=VISUALIZAÇOES&color=080c14&style=for-the-badge" alt="Contador de visitantes"/>
+  <img src="https://komarev.com/ghpvc/?username=Neto25-creator&label=VISUALIZAÇÕES&color=080c14&style=for-the-badge" alt="Contador de visitantes"/>
 </div>
