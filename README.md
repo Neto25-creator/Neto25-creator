@@ -26,8 +26,10 @@
 <div align="center">
   <h2>GitHub Stats</h2>
   <p>
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Neto25-creator&show_icons=true&bg_color=080c14&title_color=ffffff&text_color=c9d1d9&icon_color=61dafb&hide_border=true&border_radius=10" alt="GitHub Stats"/>
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Neto25-creator&layout=compact&langs_count=8&bg_color=080c14&title_color=ffffff&text_color=c9d1d9&hide_border=true&border_radius=10" alt="Top Languages"/>
+    <img src="https://streak-stats.demolab.com?user=Neto25-creator&background=080c14&border=080c14&stroke=1e293b&ring=61dafb&fire=61dafb&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=61dafb&sideLabels=c9d1d9&dates=8b949e&border_radius=10" alt="GitHub Streak"/>
+  </p>
+  <p>
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Neto25-creator&bg_color=080c14&color=c9d1d9&line=61dafb&point=ffffff&area=true&hide_border=true" alt="Activity Graph"/>
   </p>
 </div>
 
