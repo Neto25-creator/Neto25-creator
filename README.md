@@ -28,10 +28,10 @@
   <table>
     <tr>
       <td width="50%" align="center" valign="top">
-        <h3>TeIA</h3>
+        <h3>Trama</h3>
         <p>Projeto voltado à área de tecnologia e inteligência artificial — detalhes, arquitetura e código-fonte disponíveis no repositório.</p>
-        <a href="https://github.com/Neto25-creator/TeIA" target="_blank">
-          <img src="https://img.shields.io/badge/Ver_no_GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver TeIA no GitHub"/>
+        <a href="https://github.com/Neto25-creator/Trama" target="_blank">
+          <img src="https://img.shields.io/badge/Ver_no_GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver Trama no GitHub"/>
         </a>
       </td>
       <td width="50%" align="center" valign="top">
