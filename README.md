@@ -25,36 +25,58 @@
 
 <div align="center">
   <h2>Projetos em Destaque</h2>
+
+  <!-- Projeto principal em destaque total -->
   <table>
     <tr>
-      <td width="50%" align="center" valign="top">
-        <h3>Trama</h3>
-        <p>Projeto voltado à área de tecnologia e inteligência artificial — detalhes, arquitetura e código-fonte disponíveis no repositório.</p>
-        <a href="https://github.com/Neto25-creator/Trama" target="_blank">
-          <img src="https://img.shields.io/badge/Ver_no_GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver Trama no GitHub"/>
+      <td align="center" width="100%">
+        <a href="https://trama-drab.vercel.app" target="_blank">
+          <img src="https://raw.githubusercontent.com/Neto25-creator/Trama/main/docs/media/trama-hero.png" width="760" alt="Trama — Mapa mental vivo com IA" />
         </a>
-      </td>
-      <td width="50%" align="center" valign="top">
-        <h3>tentacle-agy</h3>
-        <p>Plugin de interface flutuante (estilo Dynamic Island) com avatar de polvo para a Google Antigravity IDE, exibindo status de tarefas e acesso rápido via quick-chat.</p>
-        <a href="https://github.com/Neto25-creator/tentacle-agy" target="_blank">
-          <img src="https://img.shields.io/badge/Ver_no_GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver tentacle-agy no GitHub"/>
-        </a>
+        <h3>Trama — Mapa Mental Vivo com IA</h3>
+        <p>
+          Jogue anotações, links, artigos ou códigos — a IA analisa, encaixa cada item no tema certo do mapa mental, detecta decisões contraditórias com parecer inteligente e responde perguntas citando só suas notas (RAG).
+        </p>
+        <p>
+          <code>React 19</code> · <code>TypeScript</code> · <code>WebGL2 Liquid Glass</code> · <code>Python</code> · <code>FastAPI</code> · <code>Neon Postgres</code> · <code>Multi-IA</code>
+        </p>
+        <p>
+          <a href="https://trama-drab.vercel.app" target="_blank">
+            <img src="https://img.shields.io/badge/Testar_ao_Vivo-61dafb?style=for-the-badge&logo=vercel&logoColor=080c14" alt="Testar Trama ao vivo"/>
+          </a>
+          <a href="https://github.com/Neto25-creator/Trama" target="_blank">
+            <img src="https://img.shields.io/badge/Código_no_GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver Trama no GitHub"/>
+          </a>
+        </p>
       </td>
     </tr>
+  </table>
+
+  <!-- Demais projetos em destaque -->
+  <table>
     <tr>
-      <td width="50%" align="center" valign="top">
-        <h3>house-prices-ml</h3>
-        <p>Projeto de Machine Learning voltado à análise de dados e estimativa de preços de imóveis.</p>
-        <a href="https://github.com/Neto25-creator/house-prices-ml" target="_blank">
-          <img src="https://img.shields.io/badge/Ver_no_GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver house-prices-ml no GitHub"/>
+      <td width="33%" align="center" valign="top">
+        <h3>tentacle-agy</h3>
+        <p>Plugin flutuante (estilo Dynamic Island) com avatar animado para a Google Antigravity IDE, exibindo status de tarefas e quick-chat.</p>
+        <p><code>TypeScript</code> · <code>IDE Plugin</code> · <code>UI</code></p>
+        <a href="https://github.com/Neto25-creator/tentacle-agy" target="_blank">
+          <img src="https://img.shields.io/badge/GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver tentacle-agy"/>
         </a>
       </td>
-      <td width="50%" align="center" valign="top">
+      <td width="33%" align="center" valign="top">
+        <h3>house-prices-ml</h3>
+        <p>Pipeline de Machine Learning para análise exploratória, engenharia de atributos e predição de preços de imóveis.</p>
+        <p><code>Python</code> · <code>Machine Learning</code></p>
+        <a href="https://github.com/Neto25-creator/house-prices-ml" target="_blank">
+          <img src="https://img.shields.io/badge/GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver house-prices-ml"/>
+        </a>
+      </td>
+      <td width="33%" align="center" valign="top">
         <h3>machine-learning-soja</h3>
-        <p>Projeto de Machine Learning aplicado a dados da cultura da soja para análise e modelagem preditiva.</p>
+        <p>Modelagem preditiva aplicada a dados agrícolas da cultura da soja com análise estatística e avaliação de modelos.</p>
+        <p><code>Python</code> · <code>Data Science</code></p>
         <a href="https://github.com/Neto25-creator/machine-learning-soja" target="_blank">
-          <img src="https://img.shields.io/badge/Ver_no_GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver machine-learning-soja no GitHub"/>
+          <img src="https://img.shields.io/badge/GitHub-080c14?style=for-the-badge&logo=github&logoColor=white" alt="Ver machine-learning-soja"/>
         </a>
       </td>
     </tr>
